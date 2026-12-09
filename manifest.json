@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "source": "osv/npm",
-  "sourceUpdated": "2026-12-08T00:48:32.000Z",
-  "builtAt": "2026-12-08T04:22:56.684Z",
+  "sourceUpdated": "2026-12-09T03:48:51.000Z",
+  "builtAt": "2026-12-09T04:27:26.648Z",
   "seedOnly": false,
-  "scanned": 234106,
+  "scanned": 234257,
   "warnings": [
     "Popularity refresh failed; retained bundled names: npm search HTTP 429"
   ],
-  "packages": 225625,
-  "records": 226022,
-  "sha256": "d912d28d5f40f11fc6a0689af89bb2b6373df833c9495b4c63bd389872e2d29b",
-  "bytes": 68681728
+  "packages": 225753,
+  "records": 226150,
+  "sha256": "d9c30d179b45f8fa424cd0d79c2dab8cdb5430ca1864e930d2cda6445e91aba9",
+  "bytes": 68714496
 }
