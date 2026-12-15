@@ -2,12 +2,12 @@
 
 Source: osv/npm
 
-Source snapshot: 2026-12-14T03:33:49.000Z
+Source snapshot: 2026-12-15T01:33:56.000Z
 
-Packages: 225815
+Packages: 225899
 
-Advisories: 226212
+Advisories: 226296
 
-SHA-256: b937828b962a08f672c9de740fde1f918813f45b017d3b7fca62c69ef8b2716d
+SHA-256: 597d861ca303d6b86ac854b24b190b02b4f10dbc9652c02a6da947f4d4090b2c
 
 Popularity refresh failed; retained bundled names: npm search HTTP 429
